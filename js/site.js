@@ -47,4 +47,23 @@
   } else if (opener) {
     opener.addEventListener('click', () => { window.location.href = 'assets/wechat-qr.jpg'; });
   }
+
+  // Live local time in Shanghai for the contact section.
+  document.querySelectorAll('.local-time[data-tz]').forEach(el => {
+    let format;
+    try {
+      format = new Intl.DateTimeFormat('en-GB', {timeZone: el.dataset.tz, hour: '2-digit', minute: '2-digit', hourCycle: 'h23'});
+    } catch {
+      return;
+    }
+    const tz = el.parentElement.querySelector('.tz');
+    const tick = () => {
+      const now = new Date();
+      el.textContent = format.format(now);
+      el.dateTime = now.toISOString();
+      setTimeout(tick, 60000 - (now.getSeconds() * 1000 + now.getMilliseconds()) + 50);
+    };
+    if (tz) tz.hidden = false;
+    tick();
+  });
 })();
