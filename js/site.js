@@ -66,4 +66,63 @@
     if (tz) tz.hidden = false;
     tick();
   });
+
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  // Section rules and the education timeline draw themselves the first time they scroll into view.
+  // Anything already on screen at load stays as it is, so nothing flashes.
+  if (!reduceMotion.matches && 'IntersectionObserver' in window) {
+    const drawer = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        entry.target.classList.add('drawn');
+        drawer.unobserve(entry.target);
+      }
+    }, {rootMargin: '0px 0px -12% 0px'});
+    document.querySelectorAll('.sec-head, .timeline').forEach(el => {
+      const box = el.getBoundingClientRect();
+      if (box.bottom <= 0) return;
+      el.classList.add('draw-pending');
+      if (box.top < window.innerHeight) {
+        // Already on screen: draw it as part of the opening sequence.
+        requestAnimationFrame(() => requestAnimationFrame(() => el.classList.add('drawn')));
+      } else {
+        drawer.observe(el);
+      }
+    });
+  }
+
+  // The OnCue thumbnail plays the robot's shot: on hover with a mouse, or while in view on touch screens.
+  document.querySelectorAll('.pub-video').forEach(video => {
+    if (reduceMotion.matches) return;
+    const row = video.closest('.pub') || video;
+    let wanted = false;
+    let timer;
+    const start = () => {
+      wanted = true;
+      clearTimeout(timer);
+      video.play().catch(() => {});
+    };
+    const stop = () => {
+      wanted = false;
+      clearTimeout(timer);
+      video.pause();
+    };
+    video.addEventListener('ended', () => {
+      timer = setTimeout(() => {
+        if (!wanted) return;
+        video.currentTime = 0;
+        video.play().catch(() => {});
+      }, 1200);
+    });
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      row.addEventListener('mouseenter', start);
+      row.addEventListener('mouseleave', () => {
+        stop();
+        if (video.readyState > 0) video.currentTime = 0;
+      });
+    } else if ('IntersectionObserver' in window) {
+      new IntersectionObserver(([entry]) => (entry.isIntersecting ? start() : stop()), {threshold: 0.6}).observe(video);
+    }
+  });
 })();
