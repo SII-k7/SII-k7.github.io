@@ -8,220 +8,281 @@
 <meta property="og:title" content="Keqi Zhu 朱科祺 — Robotics &amp; Embodied AI">
 <meta property="og:description" content="RL-based humanoid whole-body control · dexterous hands · robot design. Ph.D. student at Shanghai Innovation Institute.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://SII-k7.github.io/">
-<meta property="og:image" content="https://SII-k7.github.io/assets/photo.jpg">
+<meta property="og:url" content="https://sii-k7.github.io/">
+<meta property="og:image" content="https://sii-k7.github.io/assets/portrait.jpg">
+<link rel="canonical" href="https://sii-k7.github.io/">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="stylesheet" href="css/style.css">
+<link rel="preload" href="assets/fonts/Newsreader-roman-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css?v=2">
+<script src="js/site.js?v=2" defer></script>
 </head>
-<body id="about">
+<body>
+<a class="skip" href="#main">Skip to content</a>
 
-<nav>
-  <div class="logo">KEQI ZHU</div>
+<nav class="topnav" aria-label="Sections">
+  <a class="wordmark" href="#about">Keqi Zhu</a>
   <div class="navlinks">
     <a href="#about">About</a>
     <a href="#research">Research</a>
     <a href="#publications">Publications</a>
     <a href="#experience">Experience</a>
     <a href="#misc">Misc</a>
+    <a href="#contact">Contact</a>
   </div>
 </nav>
 
-<div class="wrap">
-  <header class="hero">
+<main id="main" class="wrap">
+  <header class="hero" id="about">
     <div class="hero-text">
-      <div class="eyebrow">Robotics &middot; Embodied AI &middot; Reinforcement Learning</div>
+      <p class="eyebrow">Robotics &middot; Embodied AI &middot; Reinforcement Learning</p>
       <h1>Keqi Zhu</h1>
-      <div class="cn-name">朱科祺</div>
+      <p class="cn-name" lang="zh-CN">朱科祺</p>
       <p class="lede">Ph.D. student at <a href="https://www.sii.edu.cn/" target="_blank" rel="noopener">Shanghai Innovation Institute</a>, working on <b>RL-based whole-body control for humanoid robots</b> &mdash; multi-contact locomotion and manipulation.</p>
       <p class="sub">Before diving into learning-based control, I spent years building the hardware itself &mdash; dexterous hands, grippers, and five generations of a humanoid robot. I build robots that move, and teach them to move well.</p>
       <div class="btns">
-        <a class="btn-solid" href="https://scholar.google.com/citations?user=6d3LDPgAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
-        <a class="btn-line" href="https://github.com/SII-k7" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn-ghost" href="mailto:12525108@zju.edu.cn">Email</a>
+        <a class="btn btn-solid" href="https://scholar.google.com/citations?user=6d3LDPgAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+        <a class="btn btn-line" href="https://github.com/SII-k7" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-ghost" href="mailto:12525108@zju.edu.cn">Email</a>
       </div>
+      <a class="contact-cta" href="#contact">
+        <span class="cta-note">Open to research collaborations and conversations</span>
+        <span class="cta-link">Contact me<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v10.5M3.5 8.5 8 13l4.5-4.5"/></svg></span>
+      </a>
     </div>
-    <div class="hero-photo">
-      <div class="photo-wrap"><img src="assets/photo.jpg" alt="Keqi Zhu" width="700" height="1050"></div>
-      <div class="photo-cap">SHANGHAI &middot; HANGZHOU</div>
-    </div>
+    <figure class="hero-photo">
+      <div class="photo-frame"><img src="assets/portrait.jpg" alt="Illustrated portrait of Keqi Zhu" width="760" height="1140" fetchpriority="high"></div>
+      <figcaption>Shanghai &middot; Hangzhou</figcaption>
+    </figure>
   </header>
 
-  <section class="news">
-    <div class="news-inner">
-      <div class="sec-label">RECENT NEWS</div>
-      <div class="news-items">
-        <div><span class="date">2026</span> One paper accepted to <b>RSS 2026</b> &mdash; active surface-driven reconfigurable gripper for thin-object manipulation.</div>
-        <div><span class="date">2025.09</span> Started my Ph.D. at Shanghai Innovation Institute &mdash; all in on humanoid RL. 开启人形机器人新篇章.</div>
-        <div><span class="date">2025</span> Two journal papers out: <b>IEEE/ASME T-Mech</b> (in-hand Mecanum gripper) and <b>IJRR</b> (learning-based force sensing).</div>
-      </div>
-    </div>
+  <section class="news" aria-labelledby="news-title">
+    <div class="sec-head small"><h2 id="news-title">Recent news</h2><span class="sec-cn" lang="zh-CN">近况</span></div>
+    <ul class="news-list">
+      <li><time datetime="2026-12">2026.12</time><p><b>OnCue</b> is on arXiv: reusing a humanoid whole-body policy for precision manipulation. <span class="inline-links"><a href="https://arxiv.org/abs/2612.16075" target="_blank" rel="noopener">Paper</a><a href="https://sii-k7.github.io/OnCue/" target="_blank" rel="noopener">Project page</a></span></p></li>
+      <li><time datetime="2026">2026</time><p>One paper accepted to <b>RSS 2026</b> &mdash; active surface-driven reconfigurable gripper for thin-object manipulation.</p></li>
+      <li><time datetime="2025-09">2025.09</time><p>Started my Ph.D. at Shanghai Innovation Institute &mdash; all in on humanoid RL. <span lang="zh-CN">开启人形机器人新篇章</span>.</p></li>
+      <li><time datetime="2025">2025</time><p>Two journal papers out: <b>IEEE/ASME T-Mech</b> (in-hand Mecanum gripper) and <b>IJRR</b> (learning-based force sensing).</p></li>
+    </ul>
   </section>
 
-  <section class="sec" id="research">
-    <div class="sec-head"><div class="sec-label">RESEARCH</div><div class="sec-cn">研究方向</div></div>
+  <section class="sec" id="research" aria-labelledby="research-title">
+    <div class="sec-head"><h2 id="research-title">Research</h2><span class="sec-cn" lang="zh-CN">研究方向</span></div>
     <div class="research-grid">
       <article class="r-card now">
-        <div class="r-tag">NOW &middot; 2025 &mdash;</div>
+        <p class="r-tag">Now &middot; 2025 &ndash;</p>
         <h3>Humanoid Whole-Body Control via RL</h3>
-        <div class="cn">基于强化学习的人形机器人全身控制</div>
-        <p>Reinforcement learning for humanoid whole-body control &mdash; multi-contact locomotion and loco-manipulation. Making humanoids exploit contacts with the world the way humans do, rather than avoiding them.</p>
-        <div class="r-kw"><span>Reinforcement Learning</span><span>Whole-Body Control</span><span>Multi-Contact</span><span>Sim-to-Real</span></div>
+        <p class="cn" lang="zh-CN">基于强化学习的人形机器人全身控制</p>
+        <p class="desc">Reinforcement learning for humanoid whole-body control &mdash; multi-contact locomotion and loco-manipulation. Making humanoids exploit contacts with the world the way humans do, rather than avoiding them.</p>
+        <ul class="r-kw"><li>Reinforcement Learning</li><li>Whole-Body Control</li><li>Multi-Contact</li><li>Sim-to-Real</li></ul>
       </article>
       <article class="r-card">
-        <div class="r-tag past">FOUNDATION &middot; 2021 &mdash; 2025</div>
+        <p class="r-tag">Foundation &middot; 2021 &ndash; 2025</p>
         <h3>Dexterous Hands &amp; Robot Design</h3>
-        <div class="cn">灵巧手与机器人机构设计</div>
-        <p>Mechanism design, modeling and control of dexterous grippers and novel robots &mdash; from underactuated force-sensing hands to in-hand manipulation with Mecanum wheels and origami robots.</p>
-        <div class="r-kw"><span>Mechanism Design</span><span>Underactuated Grippers</span><span>In-hand Manipulation</span><span>Force Sensing</span></div>
+        <p class="cn" lang="zh-CN">灵巧手与机器人机构设计</p>
+        <p class="desc">Mechanism design, modeling and control of dexterous grippers and novel robots &mdash; from underactuated force-sensing hands to in-hand manipulation with Mecanum wheels and origami robots.</p>
+        <ul class="r-kw"><li>Mechanism Design</li><li>Underactuated Grippers</li><li>In-hand Manipulation</li><li>Force Sensing</li></ul>
       </article>
     </div>
   </section>
 
-  <section class="sec" id="publications">
-    <div class="sec-head"><div class="sec-label">SELECTED PUBLICATIONS</div><div class="sec-cn">论文</div></div>
+  <section class="sec" id="publications" aria-labelledby="pubs-title">
+    <div class="sec-head"><h2 id="pubs-title">Selected publications</h2><span class="sec-cn" lang="zh-CN">论文</span></div>
 
     <article class="pub">
-      <div class="pub-img"><img src="assets/pubs/rss2026.png" alt="RSS 2026 — Active Surface-Driven Reconfigurable Gripper" width="500" height="300" loading="lazy"></div>
+      <a class="pub-img" href="https://sii-k7.github.io/OnCue/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="assets/pubs/oncue.jpg" alt="" width="500" height="300" loading="lazy"></a>
       <div class="pub-body">
-        <span class="pub-venue">RSS 2026</span><span class="pub-year">ROBOTICS: SCIENCE AND SYSTEMS</span>
+        <p class="pub-meta"><span class="pub-venue preprint">arXiv</span><span class="pub-year">2026 &middot; Preprint</span></p>
+        <h3>OnCue: Reusing a Humanoid Whole-Body Policy for Precision Manipulation</h3>
+        <p class="authors"><b>Keqi Zhu</b>, Zhengyao Wang, Zixuan Li, Chenhan Xiong, Haoyang Li, Liyun Yan, Yizhi Chen, Zhanxiang Cao, Yue Gao</p>
+        <p class="tldr"><span class="tldr-label">TL;DR</span> Precision manipulation without retraining the whole-body controller: OnCue predicts the joint motion an independent arm controller induces and removes it from the policy&rsquo;s joint feedback. A physical humanoid pockets 18 of 24 long cut shots using only onboard sensing.</p>
+        <p class="pub-links"><a href="https://arxiv.org/abs/2612.16075" target="_blank" rel="noopener">Paper</a><a href="https://sii-k7.github.io/OnCue/" target="_blank" rel="noopener">Project page</a><a href="https://sii-k7.github.io/OnCue/ppt/" target="_blank" rel="noopener">Interactive demo</a></p>
+      </div>
+    </article>
+
+    <article class="pub">
+      <div class="pub-img"><img src="assets/pubs/rss2026.png" alt="Active surface-driven reconfigurable gripper" width="500" height="300" loading="lazy"></div>
+      <div class="pub-body">
+        <p class="pub-meta"><span class="pub-venue">RSS 2026</span><span class="pub-year">Robotics: Science and Systems</span></p>
         <h3>Active Surface-Driven Reconfigurable Gripper: Robust Grasping and Sequential Manipulation of Thin Objects</h3>
-        <div class="authors">Ziyi Zheng, <b>Keqi Zhu</b>, Hao Wu, Yanzhe Wang, Huixu Dong</div>
-        <div class="tldr">TL;DR &mdash; A reconfigurable gripper whose active surfaces let it robustly pick up and sequentially manipulate thin, hard-to-grasp objects.</div>
-        <div class="pub-links"><span class="soon">preprint coming soon</span></div>
+        <p class="authors">Ziyi Zheng, <b>Keqi Zhu</b>, Hao Wu, Yanzhe Wang, Huixu Dong</p>
+        <p class="tldr"><span class="tldr-label">TL;DR</span> A reconfigurable gripper whose active surfaces let it robustly pick up and sequentially manipulate thin, hard-to-grasp objects.</p>
+        <p class="pub-links"><span class="soon">Preprint coming soon</span></p>
       </div>
     </article>
 
     <article class="pub">
-      <div class="pub-img"><img src="assets/pubs/tmech.jpg" alt="IEEE/ASME T-Mech — In-hand Gripper with Mecanum Wheel" width="500" height="300" loading="lazy"></div>
+      <div class="pub-img"><img src="assets/pubs/tmech.jpg" alt="In-hand gripper with Mecanum wheels" width="500" height="300" loading="lazy"></div>
       <div class="pub-body">
-        <span class="pub-venue journal">IEEE/ASME T-MECH</span><span class="pub-year">2025 &middot; JOURNAL</span>
+        <p class="pub-meta"><span class="pub-venue journal">IEEE/ASME T-Mech</span><span class="pub-year">2025 &middot; Journal</span></p>
         <h3>An In-Hand Gripper with Mecanum Wheel: Design, Modeling and Characterization</h3>
-        <div class="authors"><b>Keqi Zhu</b>, Ziyi Zheng, Sihao Yang, Jituo Li, Huixu Dong</div>
-        <div class="tldr">TL;DR &mdash; Mecanum and omni wheels embedded in a three-finger gripper act as active surfaces, enabling dexterous in-hand manipulation across five grasping configurations without complex control.</div>
-        <div class="pub-links"><a href="https://ieeexplore.ieee.org/document/11241047/" target="_blank" rel="noopener">PAPER</a></div>
+        <p class="authors"><b>Keqi Zhu</b>, Ziyi Zheng, Sihao Yang, Jituo Li, Huixu Dong</p>
+        <p class="tldr"><span class="tldr-label">TL;DR</span> Mecanum and omni wheels embedded in a three-finger gripper act as active surfaces, enabling dexterous in-hand manipulation across five grasping configurations without complex control.</p>
+        <p class="pub-links"><a href="https://ieeexplore.ieee.org/document/11241047/" target="_blank" rel="noopener">Paper</a></p>
       </div>
     </article>
 
     <article class="pub">
-      <div class="pub-img"><img src="assets/pubs/ijrr.jpg" alt="IJRR — Coupling-decoupling under-actuated gripper" width="500" height="300" loading="lazy"></div>
+      <div class="pub-img"><img src="assets/pubs/ijrr.jpg" alt="Coupling-decoupling underactuated gripper" width="500" height="300" loading="lazy"></div>
       <div class="pub-body">
-        <span class="pub-venue journal">IJRR</span><span class="pub-year">2025 &middot; JOURNAL</span>
+        <p class="pub-meta"><span class="pub-venue journal">IJRR</span><span class="pub-year">2025 &middot; Journal</span></p>
         <h3>Enabling to Learn for Force Sensing: A Coupling-Decoupling Under-actuated Gripper with Multiple-DoFs</h3>
-        <div class="authors">Huixu Dong, Jihao Li, <b>Keqi Zhu</b>, Haotian Guo, Guodong Lu</div>
-        <div class="tldr">TL;DR &mdash; Sensor-free force feedback from 0.1 N to 350 N: a hierarchical LSTM + mechanism model senses grasp forces purely through the actuator's current loop.</div>
-        <div class="pub-links"><a href="https://journals.sagepub.com/doi/10.1177/02783649251378155" target="_blank" rel="noopener">PAPER</a></div>
+        <p class="authors">Huixu Dong, Jihao Li, <b>Keqi Zhu</b>, Haotian Guo, Guodong Lu</p>
+        <p class="tldr"><span class="tldr-label">TL;DR</span> Sensor-free force feedback from 0.1&nbsp;N to 350&nbsp;N: a hierarchical LSTM and a mechanism model sense grasp forces purely through the actuator&rsquo;s current loop.</p>
+        <p class="pub-links"><a href="https://journals.sagepub.com/doi/10.1177/02783649251378155" target="_blank" rel="noopener">Paper</a></p>
       </div>
     </article>
 
     <article class="pub">
-      <div class="pub-img"><img src="assets/pubs/rss2024.jpg" alt="RSS 2024 — Multiple-DOF underactuated gripper with force sensing" width="500" height="300" loading="lazy"></div>
+      <div class="pub-img"><img src="assets/pubs/rss2024.jpg" alt="Multiple-DoF underactuated gripper with force sensing" width="500" height="300" loading="lazy"></div>
       <div class="pub-body">
-        <span class="pub-venue">RSS 2024</span><span class="pub-year">ROBOTICS: SCIENCE AND SYSTEMS</span>
+        <p class="pub-meta"><span class="pub-venue">RSS 2024</span><span class="pub-year">Robotics: Science and Systems</span></p>
         <h3>Construction of a Multiple-DOF Underactuated Gripper with Force-Sensing via Deep Learning</h3>
-        <div class="authors">Jihao Li, <b>Keqi Zhu</b>, Guodong Lu, I-Ming Chen, Huixu Dong</div>
-        <div class="tldr">TL;DR &mdash; A 2-finger 6-DoF underactuated gripper that switches between parallel and enveloping grasps, with LSTM-based force sensing and no force sensors &mdash; outperforming a Robotiq-85 baseline.</div>
-        <div class="pub-links"><a href="https://www.roboticsproceedings.org/rss20/p101.html" target="_blank" rel="noopener">PAPER</a><a href="https://arxiv.org/abs/2506.11570" target="_blank" rel="noopener">ARXIV</a></div>
+        <p class="authors">Jihao Li, <b>Keqi Zhu</b>, Guodong Lu, I-Ming Chen, Huixu Dong</p>
+        <p class="tldr"><span class="tldr-label">TL;DR</span> A two-finger, six-DoF underactuated gripper that switches between parallel and enveloping grasps, with LSTM-based force sensing and no force sensors, outperforming a Robotiq-85 baseline.</p>
+        <p class="pub-links"><a href="https://www.roboticsproceedings.org/rss20/p101.html" target="_blank" rel="noopener">Paper</a><a href="https://arxiv.org/abs/2506.11570" target="_blank" rel="noopener">arXiv</a></p>
       </div>
     </article>
 
     <article class="pub">
-      <div class="pub-img"><img src="assets/pubs/iros2024.jpg" alt="IROS 2024 — Multiple-locomotion origami robot" width="500" height="300" loading="lazy"></div>
+      <div class="pub-img"><img src="assets/pubs/iros2024.jpg" alt="Multiple-locomotion origami robot" width="500" height="300" loading="lazy"></div>
       <div class="pub-body">
-        <span class="pub-venue">IROS 2024</span><span class="pub-year">IEEE/RSJ INT. CONF. ON INTELLIGENT ROBOTS AND SYSTEMS</span>
+        <p class="pub-meta"><span class="pub-venue">IROS 2024</span><span class="pub-year">IEEE/RSJ Int. Conf. on Intelligent Robots and Systems</span></p>
         <h3>Theoretical Modeling and Bio-inspired Trajectory Optimization of A Multiple-locomotion Origami Robot</h3>
-        <div class="authors"><b>Keqi Zhu</b>, Haotian Guo, Wei Yu, Hassen Nigatu Sirag, Tong Li, Ruihong Dong, Huixu Dong</div>
-        <div class="tldr">TL;DR &mdash; An origami robot that both crawls and swims: friction-aware dynamics for crawling, plus a gait planner that finds human-like swimming strokes with maximum thrust.</div>
-        <div class="pub-links"><a href="https://arxiv.org/abs/2403.12471" target="_blank" rel="noopener">ARXIV</a></div>
+        <p class="authors"><b>Keqi Zhu</b>, Haotian Guo, Wei Yu, Hassen Nigatu Sirag, Tong Li, Ruihong Dong, Huixu Dong</p>
+        <p class="tldr"><span class="tldr-label">TL;DR</span> An origami robot that both crawls and swims: friction-aware dynamics for crawling, plus a gait planner that finds human-like swimming strokes with maximum thrust.</p>
+        <p class="pub-links"><a href="https://arxiv.org/abs/2403.12471" target="_blank" rel="noopener">arXiv</a></p>
       </div>
     </article>
 
     <article class="pub">
-      <div class="pub-img"><img src="assets/pubs/remar.png" alt="ReMAR 2024 — Stiffness of 3-PRS parallel mechanism" width="500" height="300" loading="lazy"></div>
+      <div class="pub-img"><img src="assets/pubs/remar.png" alt="3-PRS parallel mechanism stiffness map" width="500" height="300" loading="lazy"></div>
       <div class="pub-body">
-        <span class="pub-venue">ReMAR 2024</span><span class="pub-year">INT. CONF. ON RECONFIGURABLE MECHANISMS AND ROBOTS</span>
+        <p class="pub-meta"><span class="pub-venue">ReMAR 2024</span><span class="pub-year">Int. Conf. on Reconfigurable Mechanisms and Robots</span></p>
         <h3>The Stiffness of 3-PRS PM Across Parasitic and Orientational Workspace</h3>
-        <div class="authors">Hassen Nigatu, Jihao Li, <b>Keqi Zhu</b>, Junhan Zhang, Haotian Guo, Guodong Lu, Doik Kim</div>
-        <div class="tldr">TL;DR &mdash; How parasitic motion shapes the stiffness of a 3-PRS parallel mechanism across its orientational workspace.</div>
-        <div class="pub-links"></div>
+        <p class="authors">Hassen Nigatu, Jihao Li, <b>Keqi Zhu</b>, Junhan Zhang, Haotian Guo, Guodong Lu, Doik Kim</p>
+        <p class="tldr"><span class="tldr-label">TL;DR</span> How parasitic motion shapes the stiffness of a 3-PRS parallel mechanism across its orientational workspace.</p>
       </div>
     </article>
   </section>
 
-  <section class="sec" id="experience">
-    <div class="sec-head"><div class="sec-label">EDUCATION</div><div class="sec-cn">求学经历</div></div>
-    <div class="timeline">
-      <div class="t-item now">
-        <div class="t-date">2025.09 &mdash; PRESENT</div>
+  <section class="sec" id="experience" aria-labelledby="edu-title">
+    <div class="sec-head"><h2 id="edu-title">Education</h2><span class="sec-cn" lang="zh-CN">求学经历</span></div>
+    <ol class="timeline">
+      <li class="t-item now">
+        <p class="t-date">2025.09 &ndash; Present</p>
         <h3>Shanghai Innovation Institute &middot; Ph.D. in Artificial Intelligence</h3>
-        <div class="cn">上海创智学院 &middot; 人工智能 &middot; 硕转博</div>
-        <p>All in on <b>RL-based humanoid whole-body control</b> &mdash; multi-contact locomotion and manipulation.</p>
-      </div>
-      <div class="t-item">
-        <div class="t-date">2023.09 &mdash; 2025.06</div>
+        <p class="cn" lang="zh-CN">上海创智学院 &middot; 人工智能 &middot; 硕转博</p>
+        <p class="t-desc">All in on <b>RL-based humanoid whole-body control</b> &mdash; multi-contact locomotion and manipulation.</p>
+      </li>
+      <li class="t-item">
+        <p class="t-date">2023.09 &ndash; 2025.06</p>
         <h3>Zhejiang University &middot; M.S. in Mechanical Engineering</h3>
-        <div class="cn">浙江大学 &middot; 机械工程</div>
-        <p>Dexterous gripper design, modeling and control. Published at <b>RSS, IROS, T-Mech and IJRR</b>.</p>
-      </div>
-      <div class="t-item">
-        <div class="t-date">2019.09 &mdash; 2023.06</div>
+        <p class="cn" lang="zh-CN">浙江大学 &middot; 机械工程</p>
+        <p class="t-desc">Dexterous gripper design, modeling and control. Published at <b>RSS, IROS, T-Mech and IJRR</b>.</p>
+      </li>
+      <li class="t-item">
+        <p class="t-date">2019.09 &ndash; 2023.06</p>
         <h3>Zhejiang University &middot; B.Eng. in Mechanical Engineering, Chu Kochen Honors College</h3>
-        <div class="cn">浙江大学 竺可桢学院混合班 &middot; GPA 4.59/5 &middot; 专业前 5</div>
-        <p>Foundation in control engineering, embedded systems and mechanics &mdash; <b>top-5 in major</b>, National Scholarship.</p>
-      </div>
-    </div>
+        <p class="cn" lang="zh-CN">浙江大学 竺可桢学院混合班 &middot; GPA 4.59/5 &middot; 专业前 5</p>
+        <p class="t-desc">Foundation in control engineering, embedded systems and mechanics &mdash; <b>top-5 in major</b>, National Scholarship.</p>
+      </li>
+    </ol>
   </section>
 
   <section class="sec">
     <div class="two-col">
       <div>
-        <div class="sec-head"><div class="sec-label">INDUSTRY</div><div class="sec-cn">产业经历</div></div>
+        <div class="sec-head"><h2>Industry</h2><span class="sec-cn" lang="zh-CN">产业经历</span></div>
         <div class="x-item">
-          <div class="x-date">2021.08 &mdash; 2025.12</div>
-          <h4>Suishi Robotics &mdash; Lead Mechanical Designer</h4>
+          <p class="x-date">2021.08 &ndash; 2025.12</p>
+          <h3>Suishi Robotics &mdash; Lead Mechanical Designer</h3>
           <p>Led full mechanical design of a dual-arm humanoid robot through <b>five generations</b> &mdash; walking and object handover. Company acquired.</p>
         </div>
       </div>
       <div>
-        <div class="sec-head"><div class="sec-label">SELECTED HONORS</div><div class="sec-cn">荣誉</div></div>
+        <div class="sec-head"><h2>Selected honors</h2><span class="sec-cn" lang="zh-CN">荣誉</span></div>
         <ul class="honor-list">
-          <li>National Scholarship 国家奖学金</li>
-          <li>ZJU Top-10 Outstanding Students 浙江大学&ldquo;十佳大学生&rdquo;</li>
-          <li>Outstanding Graduate of Zhejiang Province 浙江省优秀毕业生</li>
-          <li>National Silver Award, &ldquo;Jingdiao Cup&rdquo; Capstone Design 全国银奖</li>
-          <li>First Prize, National Mathematics Competition 全国大学生数学竞赛一等奖</li>
+          <li>National Scholarship <span class="cn" lang="zh-CN">国家奖学金</span></li>
+          <li>ZJU Top-10 Outstanding Students <span class="cn" lang="zh-CN">浙江大学&ldquo;十佳大学生&rdquo;</span></li>
+          <li>Outstanding Graduate of Zhejiang Province <span class="cn" lang="zh-CN">浙江省优秀毕业生</span></li>
+          <li>National Silver Award, &ldquo;Jingdiao Cup&rdquo; Capstone Design <span class="cn" lang="zh-CN">全国银奖</span></li>
+          <li>First Prize, National Mathematics Competition <span class="cn" lang="zh-CN">全国大学生数学竞赛一等奖</span></li>
         </ul>
       </div>
     </div>
   </section>
 
-  <section class="sec" id="misc">
-    <div class="sec-head"><div class="sec-label">MISC</div><div class="sec-cn">学术之外 &middot; 点击展开</div></div>
+  <section class="sec" id="misc" aria-labelledby="misc-title">
+    <div class="sec-head"><h2 id="misc-title">Misc</h2><span class="sec-cn" lang="zh-CN">学术之外 &middot; 点击展开</span></div>
     <div class="misc">
       <details>
-        <summary><span>&#129504; The Brain (最强大脑) &mdash; Seasons 8, 9 &amp; 10 <span class="s-cn">江苏卫视《最强大脑》三季选手</span></span></summary>
-        <div class="d-body">Competed in three seasons of China's most-watched intelligence competition show &mdash; a different kind of problem-solving under pressure.</div>
+        <summary><span>The Brain &mdash; Seasons 8, 9 &amp; 10 <span class="cn" lang="zh-CN">江苏卫视《最强大脑》三季选手</span></span></summary>
+        <p class="d-body">Competed in three seasons of China&rsquo;s most-watched intelligence competition show &mdash; a different kind of problem-solving under pressure.</p>
       </details>
       <details>
-        <summary><span>&#127891; Campus &amp; Community <span class="s-cn">校园与社群</span></span></summary>
-        <div class="d-body">Student counselor &amp; class monitor, School of Mechanical Engineering &middot; Member of ASES (Asia-Pacific Student Entrepreneurship Society) &middot; Chen Xing Cultural China Talent Program, 13th cohort.</div>
+        <summary><span>Campus &amp; Community <span class="cn" lang="zh-CN">校园与社群</span></span></summary>
+        <p class="d-body">Student counselor and class monitor, School of Mechanical Engineering. Member of ASES (Asia-Pacific Student Entrepreneurship Society). Chen Xing Cultural China Talent Program, 13th cohort.</p>
       </details>
     </div>
   </section>
-</div>
 
-<footer>
+  <section class="sec contact" id="contact" aria-labelledby="contact-title">
+    <div class="sec-head"><h2>Contact</h2><span class="sec-cn" lang="zh-CN">联系方式</span></div>
+    <div class="contact-grid">
+      <div class="contact-main">
+        <h3 class="contact-title" id="contact-title">Let&rsquo;s connect.</h3>
+        <p class="contact-lede">Always happy to talk about humanoid whole-body control, reinforcement learning, sim-to-real transfer and robot hardware &mdash; and open to research collaborations.</p>
+        <div class="email-row">
+          <div class="email-text">
+            <p class="email-label">Email</p>
+            <a class="email-addr" href="mailto:12525108@zju.edu.cn">12525108@zju.edu.cn</a>
+          </div>
+          <button class="copy-btn" type="button" data-copy="12525108@zju.edu.cn" aria-label="Copy email address">Copy</button>
+        </div>
+        <p class="contact-aff">Shanghai Innovation Institute &middot; Zhejiang University</p>
+        <div class="contact-links">
+          <a class="btn btn-line" href="https://scholar.google.com/citations?user=6d3LDPgAAAAJ" target="_blank" rel="noopener">Google Scholar<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+          <a class="btn btn-line" href="https://github.com/SII-k7" target="_blank" rel="noopener">GitHub<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+        </div>
+        <p class="sr-only" id="copy-status" role="status" aria-live="polite"></p>
+      </div>
+      <aside class="wechat-card" aria-labelledby="wechat-title">
+        <h3 id="wechat-title">WeChat <span lang="zh-CN">微信</span></h3>
+        <p class="wechat-hint">Scan the code to add me on WeChat</p>
+        <button class="qr-open" type="button" aria-haspopup="dialog" aria-controls="qr-dialog" aria-label="Enlarge WeChat QR code"><img src="assets/wechat-qr.jpg" alt="WeChat QR code for Keqi Zhu" width="888" height="1131" loading="lazy"></button>
+        <div class="wechat-foot">
+          <span class="hint-pointer">Click the code to enlarge</span><span class="hint-touch">In WeChat, long-press the code</span>
+          <a class="save-qr" href="assets/wechat-qr.jpg" download="Keqi-Zhu-WeChat-QR.jpg">Save QR<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10"/></svg></a>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
   <div class="f-inner">
     <div>
-      <div class="f-name">Keqi Zhu<span class="cn">朱科祺</span></div>
-      <div class="f-copy">&copy; 2026 Keqi Zhu &middot; Built with plain HTML/CSS &middot; Hosted on GitHub Pages</div>
+      <p class="f-name">Keqi Zhu <span lang="zh-CN">朱科祺</span></p>
+      <p class="f-copy">&copy; 2026 Keqi Zhu &middot; Built with plain HTML/CSS &middot; Hosted on GitHub Pages</p>
     </div>
     <div class="f-links">
-      <a href="https://scholar.google.com/citations?user=6d3LDPgAAAAJ" target="_blank" rel="noopener">SCHOLAR</a>
-      <a href="https://github.com/SII-k7" target="_blank" rel="noopener">GITHUB</a>
-      <a href="mailto:12525108@zju.edu.cn">EMAIL</a>
+      <a href="https://scholar.google.com/citations?user=6d3LDPgAAAAJ" target="_blank" rel="noopener">Scholar</a>
+      <a href="https://github.com/SII-k7" target="_blank" rel="noopener">GitHub</a>
+      <a href="#contact">Contact</a>
     </div>
   </div>
 </footer>
 
+<dialog class="qr-dialog" id="qr-dialog" aria-labelledby="qr-dialog-title">
+  <div class="qr-dialog-head">
+    <h2 id="qr-dialog-title">WeChat <span lang="zh-CN">微信</span></h2>
+    <button class="qr-close" type="button" aria-label="Close">&times;</button>
+  </div>
+  <img src="assets/wechat-qr.jpg" alt="WeChat QR code for Keqi Zhu" width="888" height="1131" loading="lazy">
+  <div class="qr-dialog-foot">
+    <span>Scan with WeChat to add me</span>
+    <a class="save-qr" href="assets/wechat-qr.jpg" download="Keqi-Zhu-WeChat-QR.jpg">Save QR<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10"/></svg></a>
+  </div>
+</dialog>
 </body>
 </html>

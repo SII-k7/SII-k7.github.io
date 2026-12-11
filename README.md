@@ -1,6 +1,6 @@
 # SII-k7.github.io
 
-Keqi Zhu (朱科祺) 的个人学术主页 — 纯静态 HTML/CSS，无构建步骤。
+Keqi Zhu (朱科祺) 的个人学术主页 — 纯静态 HTML/CSS，无构建步骤。另有一个很小的 `js/site.js`，用来复制邮箱和放大微信二维码；字体 Newsreader 与 IBM Plex Sans 自托管在 `assets/fonts/`，遵循 SIL OFL 许可。
 
 ## 发布到 GitHub Pages
 
@@ -22,11 +22,11 @@ Keqi Zhu (朱科祺) 的个人学术主页 — 纯静态 HTML/CSS，无构建步
 `<article class="pub">…</article>` 块，粘贴到希望的位置，改六处：
 
 1. 图片路径 `assets/pubs/xxx.jpg`
-2. 场馆徽章 `<span class="pub-venue">`（期刊加 `journal` 类变墨绿色）
+2. 场馆行 `<p class="pub-meta">` 里的 `<span class="pub-venue">`：期刊加 `journal` 类，显示为墨绿色；预印本加 `preprint` 类
 3. 标题
 4. 作者行（自己名字用 `<b>Keqi Zhu</b>`）
 5. TL;DR 一句话
-6. 链接行（PAPER / ARXIV / VIDEO / PROJECT）
+6. 链接行（Paper / arXiv / Video / Project page）
 
 配图放到 `assets/pubs/`，建议 500px 宽 JPEG（≤150KB）。压缩命令：
 ```bash
@@ -54,3 +54,8 @@ RSS 2026 发布 arXiv 后，把 `preprint coming soon` 那行换成
 - `--accent: #b3542e` 赤陶橙（点缀色）
 - `--bg: #faf8f3` 米白背景
 - `--ink: #211d17` 深炭黑
+
+## 联系方式
+
+- 邮箱在 `index.html` 的 `#contact` 里有两处要一起改：`mailto:` 链接，以及 Copy 按钮的 `data-copy`。首屏的 Email 按钮也要同步改。
+- 微信二维码直接替换 `assets/wechat-qr.jpg`，文件名保持不变。
