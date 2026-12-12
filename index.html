@@ -13,14 +13,21 @@
 <link rel="canonical" href="https://sii-k7.github.io/">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preload" href="assets/fonts/Newsreader-roman-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=4">
-<script src="js/site.js?v=4" defer></script>
+<link rel="preload" href="assets/fonts/IBMPlexSans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css?v=5">
+<script src="js/site.js?v=5" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <nav class="topnav" aria-label="Sections">
-  <a class="wordmark" href="#about">Keqi Zhu</a>
+  <a class="wordmark" href="#about">
+    <svg class="monogram" viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M5 5v22M5 17.5 15 6h12l-7 18.2M9.8 12l4.5 11.7"/>
+      <circle cx="5" cy="17.5" r="2.3"/><circle cx="15" cy="6" r="2.3"/><circle cx="27" cy="6" r="2.3"/>
+      <circle class="ball" cx="18.6" cy="26.6" r="3.3"/>
+    </svg>Keqi Zhu
+  </a>
   <div class="navlinks">
     <a href="#about">About</a>
     <a href="#research">Research</a>
@@ -31,18 +38,20 @@
   </div>
 </nav>
 
-<main id="main" class="wrap">
+<main id="main" class="wrap" tabindex="-1">
   <header class="hero" id="about">
     <div class="hero-text">
       <p class="eyebrow">Robotics &middot; Embodied AI &middot; Reinforcement Learning</p>
-      <h1>Keqi Zhu</h1>
-      <p class="cn-name" lang="zh-CN">朱科祺</p>
-      <p class="lede">Ph.D. student at <a href="https://www.sii.edu.cn/" target="_blank" rel="noopener">Shanghai Innovation Institute</a>, working on <b>RL-based whole-body control for humanoid robots</b> &mdash; multi-contact locomotion and manipulation.</p>
+      <div class="name">
+        <h1>Keqi Zhu</h1>
+        <p class="cn-name" lang="zh-CN">朱科祺</p>
+      </div>
+      <p class="lede">Ph.D. student at <a href="https://www.sii.edu.cn/" target="_blank" rel="noopener">Shanghai Innovation Institute</a>, working on <b><span class="term">RL-based whole-body</span> control for humanoid robots</b> &mdash; <span class="term">multi-contact</span> locomotion and manipulation.</p>
       <p class="sub">Before diving into learning-based control, I spent years building the hardware itself &mdash; dexterous hands, grippers, and five generations of a humanoid robot. I build robots that move, and teach them to move well.</p>
       <div class="btns">
-        <a class="btn btn-solid" href="https://scholar.google.com/citations?user=6d3LDPgAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
-        <a class="btn btn-line" href="https://github.com/SII-k7" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn btn-ghost" href="mailto:12525108@zju.edu.cn">Email</a>
+        <a class="btn btn-solid" href="https://scholar.google.com/citations?user=6d3LDPgAAAAJ" target="_blank" rel="noopener">Google Scholar<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 12.5 12 4M4.5 4H12v7.5"/></svg></a>
+        <a class="btn btn-line" href="https://github.com/SII-k7" target="_blank" rel="noopener">GitHub<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 12.5 12 4M4.5 4H12v7.5"/></svg></a>
+        <a class="btn btn-ghost" href="mailto:12525108@zju.edu.cn"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><rect x="1" y="3" width="14" height="10" rx="1"/><path d="m2 4 6 5 6-5"/></svg>Email</a>
       </div>
       <a class="contact-cta" href="#contact">
         <span class="cta-note">Open to research collaborations and conversations</span>
@@ -70,7 +79,7 @@
     <div class="research-grid">
       <article class="r-card now">
         <p class="r-tag">Now &middot; 2025 &ndash;</p>
-        <h3>Humanoid Whole-Body Control via RL</h3>
+        <h3><span class="term">Humanoid Whole-Body</span> Control via RL</h3>
         <p class="cn" lang="zh-CN">基于强化学习的人形机器人全身控制</p>
         <p class="desc">Reinforcement learning for humanoid whole-body control &mdash; multi-contact locomotion and loco-manipulation. Making humanoids exploit contacts with the world the way humans do, rather than avoiding them.</p>
         <ul class="r-kw"><li>Reinforcement Learning</li><li>Whole-Body Control</li><li>Multi-Contact</li><li>Sim-to-Real</li></ul>
@@ -89,10 +98,13 @@
     <div class="sec-head"><h2 id="pubs-title">Selected publications</h2><span class="sec-cn" lang="zh-CN">论文</span></div>
 
     <article class="pub">
-      <a class="pub-img" href="https://sii-k7.github.io/OnCue/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><video class="pub-video" muted playsinline preload="none" poster="assets/pubs/oncue.jpg" width="500" height="300"><source src="assets/pubs/oncue-shot.mp4" type="video/mp4"></video></a>
+      <a class="pub-img pub-clip" href="https://sii-k7.github.io/OnCue/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+        <img src="assets/pubs/oncue.jpg" alt="" width="500" height="300" loading="lazy">
+        <video class="pub-video" muted playsinline preload="none" width="500" height="300"><source src="assets/pubs/oncue-shot.mp4" type="video/mp4"></video>
+      </a>
       <div class="pub-body">
         <p class="pub-meta"><span class="pub-venue preprint">arXiv</span><span class="pub-year">2026 &middot; Preprint</span></p>
-        <h3>OnCue: Reusing a Humanoid Whole-Body Policy for Precision Manipulation</h3>
+        <h3>OnCue: Reusing a Humanoid <span class="term">Whole-Body</span> Policy for Precision Manipulation</h3>
         <p class="authors"><b>Keqi Zhu</b>, Zhengyao Wang, Zixuan Li, Chenhan Xiong, Haoyang Li, Liyun Yan, Yizhi Chen, Zhanxiang Cao, Yue Gao</p>
         <p class="tldr"><span class="tldr-label">TL;DR</span> Precision manipulation without retraining the whole-body controller: OnCue predicts the joint motion an independent arm controller induces and removes it from the policy&rsquo;s joint feedback. A physical humanoid pockets 18 of 24 long cut shots using only onboard sensing.</p>
         <p class="pub-links"><a href="https://arxiv.org/abs/2612.16075" target="_blank" rel="noopener">Paper</a><a href="https://sii-k7.github.io/OnCue/" target="_blank" rel="noopener">Project page</a><a href="https://sii-k7.github.io/OnCue/ppt/" target="_blank" rel="noopener">Interactive demo</a></p>
@@ -100,7 +112,7 @@
     </article>
 
     <article class="pub">
-      <div class="pub-img"><img src="assets/pubs/rss2026.png" alt="Active surface-driven reconfigurable gripper" width="500" height="300" loading="lazy"></div>
+      <div class="pub-img"><img src="assets/pubs/rss2026.png" alt="Active surface-driven reconfigurable gripper" width="1687" height="1063" loading="lazy"></div>
       <div class="pub-body">
         <p class="pub-meta"><span class="pub-venue">RSS 2026</span><span class="pub-year">Robotics: Science and Systems</span></p>
         <h3>Active Surface-Driven Reconfigurable Gripper: Robust Grasping and Sequential Manipulation of Thin Objects</h3>
@@ -111,7 +123,7 @@
     </article>
 
     <article class="pub">
-      <div class="pub-img"><img src="assets/pubs/tmech.jpg" alt="In-hand gripper with Mecanum wheels" width="500" height="300" loading="lazy"></div>
+      <div class="pub-img"><img src="assets/pubs/tmech.jpg" alt="In-hand gripper with Mecanum wheels" width="500" height="368" loading="lazy"></div>
       <div class="pub-body">
         <p class="pub-meta"><span class="pub-venue journal">IEEE/ASME T-Mech</span><span class="pub-year">2025 &middot; Journal</span></p>
         <h3>An In-Hand Gripper with Mecanum Wheel: Design, Modeling and Characterization</h3>
@@ -122,7 +134,7 @@
     </article>
 
     <article class="pub">
-      <div class="pub-img"><img src="assets/pubs/ijrr.jpg" alt="Coupling-decoupling underactuated gripper" width="500" height="300" loading="lazy"></div>
+      <div class="pub-img"><img src="assets/pubs/ijrr.jpg" alt="Coupling-decoupling underactuated gripper" width="1405" height="830" loading="lazy"></div>
       <div class="pub-body">
         <p class="pub-meta"><span class="pub-venue journal">IJRR</span><span class="pub-year">2025 &middot; Journal</span></p>
         <h3>Enabling to Learn for Force Sensing: A Coupling-Decoupling Under-actuated Gripper with Multiple-DoFs</h3>
@@ -133,7 +145,7 @@
     </article>
 
     <article class="pub">
-      <div class="pub-img"><img src="assets/pubs/rss2024.jpg" alt="Multiple-DoF underactuated gripper with force sensing" width="500" height="300" loading="lazy"></div>
+      <div class="pub-img"><img src="assets/pubs/rss2024.jpg" alt="Multiple-DoF underactuated gripper with force sensing" width="500" height="276" loading="lazy"></div>
       <div class="pub-body">
         <p class="pub-meta"><span class="pub-venue">RSS 2024</span><span class="pub-year">Robotics: Science and Systems</span></p>
         <h3>Construction of a Multiple-DOF Underactuated Gripper with Force-Sensing via Deep Learning</h3>
@@ -144,7 +156,7 @@
     </article>
 
     <article class="pub">
-      <div class="pub-img"><img src="assets/pubs/iros2024.jpg" alt="Multiple-locomotion origami robot" width="500" height="300" loading="lazy"></div>
+      <div class="pub-img"><img src="assets/pubs/iros2024.jpg" alt="Multiple-locomotion origami robot" width="500" height="284" loading="lazy"></div>
       <div class="pub-body">
         <p class="pub-meta"><span class="pub-venue">IROS 2024</span><span class="pub-year">IEEE/RSJ Int. Conf. on Intelligent Robots and Systems</span></p>
         <h3>Theoretical Modeling and Bio-inspired Trajectory Optimization of A Multiple-locomotion Origami Robot</h3>
@@ -155,7 +167,7 @@
     </article>
 
     <article class="pub">
-      <div class="pub-img"><img src="assets/pubs/remar.png" alt="3-PRS parallel mechanism stiffness map" width="500" height="300" loading="lazy"></div>
+      <div class="pub-img"><img src="assets/pubs/remar.png" alt="3-PRS parallel mechanism stiffness map" width="1662" height="914" loading="lazy"></div>
       <div class="pub-body">
         <p class="pub-meta"><span class="pub-venue">ReMAR 2024</span><span class="pub-year">Int. Conf. on Reconfigurable Mechanisms and Robots</span></p>
         <h3>The Stiffness of 3-PRS PM Across Parasitic and Orientational Workspace</h3>

@@ -1,4 +1,4 @@
-// Small enhancements: copy the email address, and enlarge the WeChat QR code in a dialog.
+// The links, publication posters and disclosures also work without JavaScript.
 (() => {
   const status = document.getElementById('copy-status');
 
@@ -43,7 +43,7 @@
     opener.addEventListener('click', () => dialog.showModal());
     dialog.querySelector('.qr-close').addEventListener('click', () => dialog.close());
     dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
-    dialog.addEventListener('close', () => opener.focus());
+    dialog.addEventListener('close', () => opener.focus({preventScroll: true}));
   } else if (opener) {
     opener.addEventListener('click', () => { window.location.href = 'assets/wechat-qr.jpg'; });
   }
@@ -70,7 +70,7 @@
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   // Section rules and the education timeline draw themselves the first time they scroll into view.
-  // Anything already on screen at load stays as it is, so nothing flashes.
+  // Keep the rules visible when the preference changes during a visit.
   if (!reduceMotion.matches && 'IntersectionObserver' in window) {
     const drawer = new IntersectionObserver(entries => {
       for (const entry of entries) {
@@ -78,7 +78,7 @@
         entry.target.classList.add('drawn');
         drawer.unobserve(entry.target);
       }
-    }, {rootMargin: '0px 0px -12% 0px'});
+    }, {rootMargin: '0px 0px -5% 0px'});
     document.querySelectorAll('.sec-head, .timeline').forEach(el => {
       const box = el.getBoundingClientRect();
       if (box.bottom <= 0) return;
@@ -90,39 +90,66 @@
         drawer.observe(el);
       }
     });
+    reduceMotion.addEventListener('change', () => {
+      drawer.disconnect();
+      document.querySelectorAll('.draw-pending').forEach(el => el.classList.remove('draw-pending', 'drawn'));
+    }, {once: true});
   }
 
-  // The OnCue thumbnail plays the robot's shot: on hover with a mouse, or while in view on touch screens.
+  // Leave the still underneath the clip so a slow first frame or a replay never flashes black.
+  const pointer = window.matchMedia('(hover: hover) and (pointer: fine)');
   document.querySelectorAll('.pub-video').forEach(video => {
-    if (reduceMotion.matches) return;
-    const row = video.closest('.pub') || video;
+    const clip = video.parentElement;
+    const row = video.closest('.pub');
+    let visible = !('IntersectionObserver' in window);
+    let inView = false;
     let wanted = false;
     let timer;
-    const start = () => {
-      wanted = true;
-      clearTimeout(timer);
+
+    const play = () => {
+      if (!wanted) return;
+      if (video.readyState) video.currentTime = 0;
+      clip.style.setProperty('--played', 0);
       video.play().catch(() => {});
     };
-    const stop = () => {
-      wanted = false;
+    const update = () => {
+      const active = pointer.matches ? visible && row.matches(':hover, :focus-within') : inView;
+      const next = active && !document.hidden && !reduceMotion.matches;
+      if (next === wanted) return;
+      wanted = next;
       clearTimeout(timer);
+      if (wanted) return play();
       video.pause();
+      clip.classList.remove('playing');
     };
-    video.addEventListener('ended', () => {
-      timer = setTimeout(() => {
-        if (!wanted) return;
-        video.currentTime = 0;
-        video.play().catch(() => {});
-      }, 1200);
+    video.addEventListener('playing', () => {
+      if (wanted) clip.classList.add('playing');
     });
-    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
-      row.addEventListener('mouseenter', start);
-      row.addEventListener('mouseleave', () => {
-        stop();
-        if (video.readyState > 0) video.currentTime = 0;
-      });
-    } else if ('IntersectionObserver' in window) {
-      new IntersectionObserver(([entry]) => (entry.isIntersecting ? start() : stop()), {threshold: 0.6}).observe(video);
+    video.addEventListener('timeupdate', () => {
+      if (video.duration) clip.style.setProperty('--played', video.currentTime / video.duration);
+    });
+    video.addEventListener('ended', () => {
+      // Hold the finish briefly, dissolve back to the still, then start the next shot.
+      timer = setTimeout(() => {
+        clip.classList.remove('playing');
+        timer = setTimeout(play, 750);
+      }, 450);
+    });
+    row.addEventListener('mouseenter', update);
+    row.addEventListener('mouseleave', update);
+    row.addEventListener('focusin', update);
+    row.addEventListener('focusout', event => {
+      if (!row.contains(event.relatedTarget)) update();
+    });
+    reduceMotion.addEventListener('change', update);
+    pointer.addEventListener('change', update);
+    document.addEventListener('visibilitychange', update);
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(([entry]) => {
+        visible = entry.isIntersecting;
+        inView = entry.intersectionRatio >= .6;
+        update();
+      }, {threshold: [0, .6]}).observe(clip);
     }
   });
 })();
